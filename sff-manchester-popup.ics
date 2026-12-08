@@ -5,18 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:sff-manchester-popup-20270125@sixfiguredfemales.com
-DTSTAMP:20261208T090000Z
+DTSTAMP:20261208T093000Z
 DTSTART:20270125T120000Z
 DTEND:20270125T150000Z
 SUMMARY:Six Figured Females Manchester Pop-Up
-LOCATION:The Ivy Spinningfields\, Manchester
+LOCATION:The Ivy Manchester Brasserie\, The Pavilion\, Byrom Street\, Manc
+ hester M3 3HG
 DESCRIPTION:Drinks\, canapés and networking with established female founde
  rs. Questions: hello@sixfiguredfemales.com
 URL:https://manchester.sixfiguredfemales.com
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:SFF Manchester Pop-Up tomorrow at The Ivy Spinningfields\, 12 no
- on
+DESCRIPTION:SFF Manchester Pop-Up tomorrow at The Ivy Manchester Brasserie
+ \, 12 noon
 TRIGGER:-P1D
 END:VALARM
 END:VEVENT
