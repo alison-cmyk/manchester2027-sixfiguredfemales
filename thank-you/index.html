@@ -294,6 +294,15 @@ body.cb-open .cb{display:block}
 .cb-link{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
 @media(max-width:600px){.wa-btn span{display:none}.wa-btn{padding:14px}}
 </style>
+
+<style>
+@media (max-width:700px){
+ .rows>div{border-left:0!important;padding-left:0!important;padding-right:0!important;border-top:1px solid #55504a}
+ .rows>div:first-child{border-top:0}
+ .rows-b>div{border-left:0!important;padding-left:0!important;padding-right:0!important}
+ section,header,footer{padding-left:24px!important;padding-right:24px!important}
+}
+</style>
 </head>
 <body>
 <div class="sff" style="width:100%">
@@ -308,7 +317,7 @@ body.cb-open .cb{display:block}
 <p class="sff-eyebrow">You're on the list</p>
 <h1 class="sff-display" style="font-size:clamp(44px,7vw,88px);line-height:.98;letter-spacing:-.01em">See you <span class="ital">at The Ivy.</span></h1>
 <p class="sff-lead" style="color:#b5aea6">Your place is booked for the Six Figured Females Manchester Pop-Up.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin-top:56px;border-top:1px solid #55504a;border-bottom:1px solid #55504a">
+<div class="rows" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));margin-top:56px;border-top:1px solid #55504a;border-bottom:1px solid #55504a">
 <div style="padding:28px 24px 28px 0"><p class="sff-eyebrow" style="margin-bottom:12px">Date</p><p class="sff-display sff-display--s">Monday 25 January 2027</p></div>
 <div style="padding:28px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow" style="margin-bottom:12px">Time</p><p class="sff-display sff-display--s">12 noon until 3pm</p></div>
 <div style="padding:28px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow" style="margin-bottom:12px">Venue</p><p class="sff-display sff-display--s">The Ivy Manchester Brasserie</p></div>
@@ -330,7 +339,7 @@ body.cb-open .cb{display:block}
 </section>
 
 <section class="sff-section sff-section--stone" style="padding:112px 40px">
-<div style="max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:64px">
+<div style="max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:64px">
 <div>
 <p class="sff-eyebrow">Know a founder who should be there?</p>
 <h2 class="sff-display sff-display--m">The best rooms are full of women who <span class="ital">already know someone in them.</span></h2>

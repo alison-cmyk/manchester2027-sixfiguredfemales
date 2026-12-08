@@ -305,6 +305,15 @@ body.cb-open .cb{display:block}
 .cb-link{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
 @media(max-width:600px){.wa-btn span{display:none}.wa-btn{padding:14px}}
 </style>
+
+<style>
+@media (max-width:700px){
+ .rows>div{border-left:0!important;padding-left:0!important;padding-right:0!important;border-top:1px solid #55504a}
+ .rows>div:first-child{border-top:0}
+ .rows-b>div{border-left:0!important;padding-left:0!important;padding-right:0!important}
+ section,header,footer{padding-left:24px!important;padding-right:24px!important}
+}
+</style>
 </head>
 <body>
 <div class="sff" style="width:100%">
@@ -320,7 +329,7 @@ body.cb-open .cb{display:block}
 <p class="sff-eyebrow">An invitation · Manchester</p>
 <h1 class="sff-display" style="font-size:clamp(44px,7vw,96px);line-height:.98;letter-spacing:-.01em;max-width:14ch">One afternoon at The Ivy. <span class="ital">Six Figured Females comes to Manchester.</span></h1>
 <p class="sff-lead" style="color:#b5aea6;max-width:52ch">A glass in your hand, canapés going round and a room of established female founders. This is what SFF feels like, and what it could look like in your city.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;margin-top:64px;border-top:1px solid #55504a;border-bottom:1px solid #55504a">
+<div class="rows" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:0;margin-top:64px;border-top:1px solid #55504a;border-bottom:1px solid #55504a">
 <div style="padding:28px 24px 28px 0"><p class="sff-eyebrow" style="margin-bottom:12px">Date</p><p class="sff-display sff-display--s">Monday 25 January 2027</p></div>
 <div style="padding:28px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow" style="margin-bottom:12px">Time</p><p class="sff-display sff-display--s">12 noon until 3pm</p></div>
 <div style="padding:28px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow" style="margin-bottom:12px">Venue</p><p class="sff-display sff-display--s">The Ivy Manchester Brasserie</p></div>
@@ -337,7 +346,7 @@ body.cb-open .cb{display:block}
 <section class="sff-section--stone" style="padding:56px 40px">
 <div style="max-width:1200px;margin:0 auto">
 <p class="sff-eyebrow" style="text-align:center;margin-bottom:32px">What guests said after our Winter Soirée at Fortnum &amp; Mason</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:32px;text-align:center">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:32px;text-align:center">
 <p class="sff-display sff-display--s ital" style="margin:0">“The energy was electric.”</p>
 <p class="sff-display sff-display--s ital" style="margin:0">“Honestly had the best time!”</p>
 <p class="sff-display sff-display--s ital" style="margin:0">“My favourite so far!!”</p>
@@ -346,7 +355,7 @@ body.cb-open .cb{display:block}
 </section>
 
 <section class="sff-section" style="padding:128px 40px">
-<div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:64px;align-items:center">
+<div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:64px;align-items:center">
 <div>
 <p class="sff-eyebrow">The venue</p>
 <h2 class="sff-display sff-display--l">Flowers, low lamplight <span class="ital">and the Manchester skyline.</span></h2>
@@ -378,7 +387,7 @@ body.cb-open .cb{display:block}
 <div style="max-width:1200px;margin:0 auto">
 <p class="sff-eyebrow">The room</p>
 <h2 class="sff-display sff-display--l" style="max-width:20ch">A room of established founders <span class="ital">who've built something.</span></h2>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:64px;margin-top:64px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:64px;margin-top:64px">
 <div>
 <p class="sff-eyebrow" style="color:#202020">Who'll be there</p>
 <p class="sff-body" style="border-top:1px solid var(--line);padding-top:16px">◆ Female founders two years or more into business</p>
@@ -392,7 +401,7 @@ body.cb-open .cb{display:block}
 <p class="sff-body" style="border-top:1px solid var(--line);padding-top:16px">✕ A sales room. Nobody will sell to you</p>
 </div>
 </div>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px;margin-top:96px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px;margin-top:96px">
 <img loading="lazy" src="images/colchester-table.jpg" alt="SFF Colchester members in conversation at their monthly meeting" style="display:block;width:100%;height:480px;object-fit:cover">
 <img loading="lazy" src="images/colchester-mirror.jpg" alt="SFF Colchester members reflected in a round mirror during a meeting" style="display:block;width:100%;height:480px;object-fit:cover;object-position:center 35%">
 </div>
@@ -408,7 +417,7 @@ body.cb-open .cb{display:block}
 <p class="sff-eyebrow">Your city</p>
 <h2 class="sff-display sff-display--l" style="max-width:20ch">Picture SFF <span class="ital">in Manchester.</span></h2>
 <p class="sff-lead" style="color:#b5aea6">SFF started in 2022 with three friends who wanted a better room to network in. Today we have groups across Essex, Hertfordshire, Cambridgeshire and London. Here's what a Manchester group would give you.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;margin-top:64px;border-top:1px solid #55504a">
+<div class="rows" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:0;margin-top:64px;border-top:1px solid #55504a">
 <div style="padding:32px 24px 32px 0"><p class="sff-eyebrow">01</p><p class="sff-display sff-display--s">Monthly meetings</p><p class="sff-body sff-body--s" style="color:#b5aea6">The same faces at the same table every month, in a venue worth getting dressed for.</p></div>
 <div style="padding:32px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow">02</p><p class="sff-display sff-display--s">A private WhatsApp</p><p class="sff-body sff-body--s" style="color:#b5aea6">Questions answered between meetings by women who've been there.</p></div>
 <div style="padding:32px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow">03</p><p class="sff-display sff-display--s">Soirées and socials</p><p class="sff-body sff-body--s" style="color:#b5aea6">Like our Winter Soirée in the 3'6 Bar at Fortnum &amp; Mason.</p></div>
@@ -434,7 +443,7 @@ body.cb-open .cb{display:block}
 <p class="sff-eyebrow">Our events</p>
 <h2 class="sff-display sff-display--l" style="max-width:22ch">The Winter Soirée, <span class="ital">the 3'6 Bar at Fortnum &amp; Mason.</span></h2>
 <p class="sff-body">A sold-out room of female founders, one afternoon on Piccadilly, 1 December 2026. Manchester's afternoon at The Ivy is cut from the same cloth.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px;margin-top:56px">
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:16px;margin-top:56px">
 <img loading="lazy" src="images/winter-room.jpg" alt="Guests talking at the SFF Winter Soirée at Fortnum &amp; Mason" style="display:block;width:100%;height:520px;object-fit:cover">
 <img loading="lazy" src="images/winter-group.jpg" alt="Five SFF guests by the Christmas tree at the Winter Soirée" style="display:block;width:100%;height:520px;object-fit:cover;object-position:center 30%">
 </div>
@@ -446,7 +455,7 @@ body.cb-open .cb{display:block}
 <p class="sff-eyebrow">The Winter Soirée · Fortnum &amp; Mason · Sold out</p>
 <h2 class="sff-display sff-display--l" style="max-width:20ch">What the room said <span class="ital">the morning after.</span></h2>
 <p class="sff-lead" style="color:#b5aea6">Messages from the women who were there on 1 December, in their own words.</p>
-<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0;margin-top:64px;border-top:1px solid #55504a">
+<div class="rows-b" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:0;margin-top:64px;border-top:1px solid #55504a">
 <div style="padding:40px 32px 40px 0;border-bottom:1px solid #55504a"><p class="sff-display" style="font-size:24px;line-height:1.35;margin:0">“Currently on the sofa having swapped sparkly boots for pjs and reflecting on a fabulous day. Wonderful to meet so many amazing women today.”</p></div>
 <div style="padding:40px 32px;border-left:1px solid #55504a;border-bottom:1px solid #55504a"><p class="sff-display" style="font-size:24px;line-height:1.35;margin:0">“Just got home (after another cancelled train!) but totally worth it.”</p></div>
 <div style="padding:40px 0 40px 32px;border-left:1px solid #55504a;border-bottom:1px solid #55504a"><p class="sff-display" style="font-size:24px;line-height:1.35;margin:0">“It's amazing to see what you've created and to be part of something so special.”</p></div>
@@ -466,7 +475,7 @@ body.cb-open .cb{display:block}
 </section>
 
 <section class="sff-section" style="padding:128px 40px">
-<div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:64px;align-items:center">
+<div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:64px;align-items:center">
 <img loading="lazy" src="images/cambridge-cake.jpg" alt="An SFF Cambridge member celebrates with a cake while the group takes photos" style="display:block;width:100%;height:560px;object-fit:cover;object-position:center 30%">
 <div>
 <p class="sff-eyebrow">Regional Partners</p>
@@ -490,7 +499,7 @@ body.cb-open .cb{display:block}
 </section>
 
 <section id="book" class="sff-section--ink" style="padding:160px 40px">
-<div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:64px">
+<div style="max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:64px">
 <div style="display:flex;flex-direction:column">
 <p class="sff-eyebrow">Secure your place</p>
 <h2 class="sff-display sff-display--l">One afternoon. One room. <span class="ital">Then it's Manchester's turn.</span></h2>
