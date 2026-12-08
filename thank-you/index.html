@@ -277,6 +277,23 @@ a{color:#202020}a:hover{color:#6b6660}
 html{scroll-behavior:smooth}
 img{max-width:100%}
 </style>
+
+<style>
+.wa-btn{position:fixed;right:20px;bottom:20px;z-index:50;display:flex;align-items:center;gap:10px;background:#202020;color:#fcfaf7;text-decoration:none;font-family:var(--font-sans);font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:14px 18px;border:1px solid #55504a;transition:bottom .2s ease}
+.wa-btn:hover{background:#fcfaf7;color:#202020}
+.wa-btn svg{width:18px;height:18px;flex:none}
+body.cb-open .wa-btn{bottom:var(--cb-h,140px)}
+.cb{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fcfaf7;color:#202020;border-top:1px solid #7d7368;padding:20px 24px;display:none}
+body.cb-open .cb{display:block}
+.cb__in{max-width:1100px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;justify-content:space-between}
+.cb p{margin:0;font-family:var(--font-sans);font-size:15px;line-height:1.6;font-weight:300;max-width:62ch}
+.cb__btns{display:flex;gap:12px;flex-wrap:wrap}
+.cb button{font-family:var(--font-sans);font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:14px 22px;cursor:pointer;border:1px solid #202020;min-width:120px}
+.cb .cb-yes{background:#202020;color:#fcfaf7}
+.cb .cb-no{background:#fcfaf7;color:#202020}
+.cb-link{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
+@media(max-width:600px){.wa-btn span{display:none}.wa-btn{padding:14px}}
+</style>
 </head>
 <body>
 <div class="sff" style="width:100%">
@@ -338,9 +355,38 @@ img{max-width:100%}
 <footer class="sff-footer" style="padding:72px 40px 48px">
 <div style="max-width:1000px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px;align-items:flex-end">
 <div><p class="sff-display sff-display--m">Six Figured Females</p><p class="sff-footer__head" style="margin-top:12px">Membership club for female founders</p></div>
-<div><a class="sff-footer__link" href="https://sixfiguredfemales.com">sixfiguredfemales.com</a><a class="sff-footer__link" href="https://instagram.com/sixfiguredfemales">@sixfiguredfemales</a></div>
+<div><a class="sff-footer__link" href="https://sixfiguredfemales.com">sixfiguredfemales.com</a><a class="sff-footer__link" href="https://instagram.com/sixfiguredfemales">@sixfiguredfemales</a> <button type="button" class="cb-link sff-footer__link" data-cookie-settings>Cookie settings</button></div>
 </div>
 </footer>
 </div>
+
+<a class="wa-btn" href="https://wa.me/447783703433?text=Hi%20Alison%2C%20I%20have%20a%20question%20about%20the%20Manchester%20Pop-Up%20at%20The%20Ivy" target="_blank" rel="noopener" aria-label="Questions? WhatsApp us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.2-1.5-2-1-1 .9c-1-.4-2.1-1.5-2.5-2.5l.9-1-1-2z"/></svg><span>Questions? WhatsApp us</span></a>
+<div class="cb" role="dialog" aria-label="Cookie choices" aria-live="polite"><div class="cb__in">
+<p>We use cookies to see how people find this page and to measure our adverts. Nothing loads unless you say yes. Read our <a href="https://sixfiguredfemales.com/cookie-policy/">cookie policy</a> and <a href="https://sixfiguredfemales.com/privacy-policy-2/">privacy policy</a>.</p>
+<div class="cb__btns"><button type="button" class="cb-no">Decline</button><button type="button" class="cb-yes">Accept</button></div>
+</div></div>
+<script>
+(function(){
+var KEY='sff_consent',PIXEL='1997970133944379',PAGE='thanks';
+function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+function loadPixel(){
+ if(window.fbq)return;
+ !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init',PIXEL);fbq('track','PageView');
+ if(PAGE==='sales'){fbq('track','ViewContent',{content_name:'SFF Manchester Pop-Up',value:95,currency:'GBP'});}
+ if(PAGE==='thanks'){var done;try{done=localStorage.getItem('sff_mcr_purchase')}catch(e){}
+  if(!done){fbq('track','Purchase',{content_name:'SFF Manchester Pop-Up',value:95,currency:'GBP'});try{localStorage.setItem('sff_mcr_purchase','1')}catch(e){}}}
+}
+var cb=document.querySelector('.cb');
+function open(){document.body.classList.add('cb-open');requestAnimationFrame(function(){document.body.style.setProperty('--cb-h',(cb.offsetHeight+20)+'px')})}
+function close(){document.body.classList.remove('cb-open')}
+document.querySelector('.cb-yes').addEventListener('click',function(){set('yes');close();loadPixel()});
+document.querySelector('.cb-no').addEventListener('click',function(){set('no');close()});
+var again=document.querySelector('[data-cookie-settings]');
+if(again)again.addEventListener('click',function(){open()});
+var c=get(); if(c==='yes'){loadPixel()} else if(c!=='no'){open()}
+})();
+</script>
 </body>
 </html>
