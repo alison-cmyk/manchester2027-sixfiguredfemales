@@ -314,6 +314,13 @@ body.cb-open .cb{display:block}
  section,header,footer{padding-left:24px!important;padding-right:24px!important}
 }
 </style>
+<style>
+@media (min-width:701px){
+ .cards3{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .cards3>div{border-bottom:1px solid #55504a}
+ .cards3>div:nth-child(3n+1){border-left:0!important;padding-left:0!important}
+}
+</style>
 </head>
 <body>
 <div class="sff" style="width:100%">
@@ -372,8 +379,8 @@ body.cb-open .cb{display:block}
 <h2 class="sff-display sff-display--l" style="margin-bottom:48px">Twelve until three, <span class="ital">from the moment you arrive.</span></h2>
 <div class="tl"><p class="sff-display sff-display--m" style="margin:0">18 Jan</p><div><p class="sff-display sff-display--s">Before</p><p class="sff-body" style="margin-top:8px">A week before, our private WhatsApp group opens and the online guest directory goes live. See who's coming, say hello and arrive already knowing a few faces.</p></div></div>
 <div class="tl"><p class="sff-display sff-display--m" style="margin:0">12.00</p><div><p class="sff-display sff-display--s">Arrive</p><p class="sff-body" style="margin-top:8px">A welcome drink as you walk in. We'll introduce you to someone straight away, so nobody stands at the edge of the room.</p></div></div>
-<div class="tl"><p class="sff-display sff-display--m" style="margin:0">12.30</p><div><p class="sff-display sff-display--s">Meet</p><p class="sff-body" style="margin-top:8px">Canapés go round and the conversation starts. No pitches and no timers, just founders getting to know each other properly.</p></div></div>
-<div class="tl"><p class="sff-display sff-display--m" style="margin:0">1.30</p><div><p class="sff-display sff-display--s">Hear</p><p class="sff-body" style="margin-top:8px">Alison Cooper on how SFF works, what our groups look like month to month and what a Manchester group could be.</p></div></div>
+<div class="tl"><p class="sff-display sff-display--m" style="margin:0">12.30</p><div><p class="sff-display sff-display--s">Meet</p><p class="sff-body" style="margin-top:8px">Canapés go round and the conversation starts. No pitch rounds and no timers, just founders getting to know each other properly.</p></div></div>
+<div class="tl"><p class="sff-display sff-display--m" style="margin:0">1.30</p><div><p class="sff-display sff-display--s">Hear</p><p class="sff-body" style="margin-top:8px">A short talk from me on how SFF works, what our groups look like month to month and what a Manchester group could be. I'll also share how you could run SFF in Manchester yourself, as one of our Regional Partners.</p></div></div>
 <div class="tl"><p class="sff-display sff-display--m" style="margin:0">2.00</p><div><p class="sff-display sff-display--s">Stay</p><p class="sff-body" style="margin-top:8px">More time to talk, swap numbers and make plans. We close the room at 3pm.</p></div></div>
 <div class="tl" style="border-bottom:1px solid var(--line)"><p class="sff-display sff-display--m" style="margin:0">After</p><div><p class="sff-display sff-display--s">Keep going</p><p class="sff-body" style="margin-top:8px">The WhatsApp group and directory stay open, so the conversations and introductions carry on long after the last canapé.</p></div></div>
 <blockquote class="sff-quote" style="margin-top:64px">
@@ -398,7 +405,7 @@ body.cb-open .cb{display:block}
 <p class="sff-eyebrow" style="color:#202020">What this isn't</p>
 <p class="sff-body" style="border-top:1px solid var(--line);padding-top:16px">✕ Sixty-second pitch rounds</p>
 <p class="sff-body" style="border-top:1px solid var(--line);padding-top:16px">✕ Forced referrals or networking timers</p>
-<p class="sff-body" style="border-top:1px solid var(--line);padding-top:16px">✕ A sales room. Nobody will sell to you</p>
+<p class="sff-body" style="border-top:1px solid var(--line);padding-top:16px">✕ Guests selling to each other</p>
 </div>
 </div>
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px;margin-top:96px">
@@ -417,12 +424,13 @@ body.cb-open .cb{display:block}
 <p class="sff-eyebrow">Your city</p>
 <h2 class="sff-display sff-display--l" style="max-width:20ch">Picture SFF <span class="ital">in Manchester.</span></h2>
 <p class="sff-lead" style="color:#b5aea6">SFF started in 2022 with three friends who wanted a better room to network in. Today we have groups across Essex, Hertfordshire, Cambridgeshire and London. Here's what a Manchester group would give you.</p>
-<div class="rows" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:0;margin-top:64px;border-top:1px solid #55504a">
+<div class="rows cards3" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:0;margin-top:64px;border-top:1px solid #55504a">
 <div style="padding:32px 24px 32px 0"><p class="sff-eyebrow">01</p><p class="sff-display sff-display--s">Monthly meetings</p><p class="sff-body sff-body--s" style="color:#b5aea6">The same faces at the same table every month, in a venue worth getting dressed for.</p></div>
 <div style="padding:32px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow">02</p><p class="sff-display sff-display--s">A private WhatsApp</p><p class="sff-body sff-body--s" style="color:#b5aea6">Questions answered between meetings by women who've been there.</p></div>
 <div style="padding:32px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow">03</p><p class="sff-display sff-display--s">Soirées and socials</p><p class="sff-body sff-body--s" style="color:#b5aea6">Like our Winter Soirée in the 3'6 Bar at Fortnum &amp; Mason.</p></div>
 <div style="padding:32px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow">04</p><p class="sff-display sff-display--s">Retreats</p><p class="sff-body sff-body--s" style="color:#b5aea6">Time away with members, from day trips to country house stays.</p></div>
 <div style="padding:32px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow">05</p><p class="sff-display sff-display--s">Masterminds</p><p class="sff-body sff-body--s" style="color:#b5aea6">A small group of founders round one table for a full day, working on each other's businesses. By application.</p></div>
+<div style="padding:32px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow">06</p><p class="sff-display sff-display--s">Online masterclasses</p><p class="sff-body sff-body--s" style="color:#b5aea6">Sessions online between meetings, so you keep learning without leaving your desk.</p></div>
 </div>
 <img loading="lazy" src="images/cambridge-table.jpg" alt="SFF Cambridge members laughing around the table at their monthly meeting" style="display:block;width:100%;height:620px;object-fit:cover;object-position:center 55%;margin-top:64px">
 <p class="caption" style="color:#b5aea6;margin-top:12px">SFF Cambridge, September 2026</p>
