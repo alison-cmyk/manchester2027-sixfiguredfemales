@@ -579,6 +579,22 @@ var c=get(); if(c==='yes'){loadPixel()} else if(c!=='no'){open()}
 })();
 </script>
 <div aria-hidden="true" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"><div class="builder-v2-widget tc-v2-widget-embeddable_button tc-v2-embeddable-trigger" data-widget-layout="embeddable_button" data-thrivecart-account="onlinetechhub" data-thrivecart-tpl="v2" data-thrivecart-product="76" data-thrivecart-modal="on" data-thrivecart-modal-opts="{&quot;style_modal_width&quot;:&quot;40&quot;,&quot;style_content_border_radius&quot;:&quot;0&quot;,&quot;attr_modal_background&quot;:&quot;on&quot;,&quot;style_modal_background_color&quot;:&quot;#202020&quot;,&quot;style_modal_background_opacity&quot;:&quot;70&quot;,&quot;attr_modal_blur&quot;:&quot;on&quot;,&quot;attr_content_shadow&quot;:&quot;off&quot;}"><div data-size="auto" data-style="rounded" data-align="center" data-block="embeddable_button" class="builder-v2-block builder-v2-block-embeddable_button"><button tabindex="-1" class="tc-v2-embeddable-trigger-el button" id="tc-open"><span>Book</span></button></div></div></div>
+<script>
+/* Pass ad tracking (UTMs, fbclid) from this page's address into the ThriveCart checkout, so each order carries its source through to Zapier and Keap. Values are only remembered for a return visit if cookies were accepted. */
+(function(){
+ var KEYS=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'],STORE='sff_mcr_utm',DAYS=30;
+ var q=new URLSearchParams(location.search),found={},any=false;
+ KEYS.forEach(function(k){var v=q.get(k);if(v){found[k]=v.slice(0,200);any=true}});
+ var consent=null;try{consent=localStorage.getItem('sff_consent')}catch(e){}
+ if(any){if(consent==='yes'){try{localStorage.setItem(STORE,JSON.stringify({t:Date.now(),v:found}))}catch(e){}}}
+ else if(consent==='yes'){try{var o=JSON.parse(localStorage.getItem(STORE)||'null');if(o&&Date.now()-o.t<DAYS*864e5){found=o.v;any=true}}catch(e){}}
+ if(!any)return;
+ var parts=[];
+ KEYS.forEach(function(k){if(found[k]){var v=encodeURIComponent(found[k]);if(k.indexOf('utm_')===0)parts.push(k+'='+v);parts.push('passthrough['+k+']='+v)}});
+ var el=document.querySelector('[data-thrivecart-product="76"]');
+ if(el)el.setAttribute('data-thrivecart-querystring',parts.join('&'));
+})();
+</script>
 <script async src="//tinder.thrivecart.com/embed/v2/thrivecart.js"></script>
 <script>document.addEventListener("click",function(e){var a=e.target.closest("[data-book]");if(!a)return;var t=document.getElementById("tc-open");if(t){e.preventDefault();t.click();}});</script>
 <script>
