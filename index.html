@@ -326,11 +326,6 @@ body.cb-open .cb{display:block}
 <body>
 <div class="sff" style="width:100%">
 
-<header style="background:#202020;color:#fcfaf7;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;padding:22px 40px;border-bottom:1px solid #55504a">
-<p class="eyebrow" style="margin:0;text-transform:uppercase;color:#fcfaf7">Six Figured Females</p>
-<p class="eyebrow" style="margin:0;text-transform:uppercase;color:#b5aea6">Manchester · The Ivy · 25.01.27</p>
-<a class="sff-btn sff-btn--secondary" href="#book" data-book style="color:#fcfaf7;border-color:#b5aea6">Book · £95</a>
-</header>
 
 <section class="sff-section--ink" style="padding:120px 40px 0">
 <div style="max-width:1200px;margin:0 auto">
@@ -528,10 +523,17 @@ body.cb-open .cb{display:block}
 </div></div>
 <script>
 (function(){
-var KEY='sff_consent',PIXEL='1997970133944379',PAGE='sales';
+var KEY='sff_consent',PIXEL='1997970133944379',GA_ID='',PAGE='sales';
 function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
 function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+function loadGA(){
+ if(!GA_ID||window.gtag)return;
+ var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(g);
+ window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',GA_ID);
+ if(PAGE==='thanks'){var gd;try{gd=localStorage.getItem('sff_mcr_ga_purchase')}catch(e){} if(!gd){gtag('event','purchase',{currency:'GBP',value:95,items:[{item_name:'SFF Manchester at The Ivy',price:95,quantity:1}]});try{localStorage.setItem('sff_mcr_ga_purchase','1')}catch(e){}}}
+}
 function loadPixel(){
+ loadGA();
  if(window.fbq)return;
  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
  fbq('init',PIXEL);fbq('track','PageView');
