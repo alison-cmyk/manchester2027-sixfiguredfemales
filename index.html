@@ -322,27 +322,49 @@ body.cb-open .cb{display:block}
 }
 </style>
 <style>@media (max-width:700px){.why-r{border-left:0!important;padding-left:0!important;border-top:1px solid #55504a;padding-top:32px}}</style>
+<style>
+/* Keep everything inside the screen on every phone, Safari included */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+html,body{max-width:100%;overflow-x:hidden}
+.sff *{min-width:0}
+.sff p,.sff h1,.sff h2,.sff h3,.sff li,.sff a,.sff blockquote{overflow-wrap:break-word}
+.sff-eyebrow{line-height:1.6!important}
+@media (max-width:700px){
+ section{padding-top:64px!important;padding-bottom:64px!important}
+ section.hero{padding-top:48px!important;padding-bottom:0!important}
+ .hero-in{display:flex;flex-direction:column}
+ .hero-in>.hero-img{order:3;height:260px!important;margin-top:32px!important}
+ .hero-in>.hero-rows{order:4;margin-top:32px!important}
+ .hero-in>.hero-btns{order:5;margin-top:32px!important;padding-bottom:48px}
+ .sff img[style*="object-fit"]:not(.hero-img){height:240px!important;min-height:0!important}
+ .sff blockquote{margin-top:48px!important}
+ .sff [style*="gap:64px"],.sff [style*="gap:80px"]{gap:40px!important}
+ .sff-display[style*="font-size:72px"]{font-size:56px!important;margin-top:32px!important}
+ .wa-btn{opacity:0;pointer-events:none;transition:opacity .2s ease,bottom .2s ease}
+ body.past-hero .wa-btn{opacity:1;pointer-events:auto}
+}
+</style>
 </head>
 <body>
 <div class="sff" style="width:100%">
 
 
-<section class="sff-section--ink" style="padding:120px 40px 0">
-<div style="max-width:1200px;margin:0 auto">
+<section class="sff-section--ink hero" style="padding:120px 40px 0">
+<div class="hero-in" style="max-width:1200px;margin:0 auto">
 <p class="sff-eyebrow">Six Figured Females · Manchester</p>
 <h1 class="sff-display" style="font-size:clamp(44px,7vw,96px);line-height:.98;letter-spacing:-.01em;max-width:15ch">Manchester female founders, <span class="ital">this afternoon is for you.</span></h1>
 <p class="sff-lead" style="color:#b5aea6;max-width:54ch">Drinks, canapés and proper conversation at The Ivy Manchester Brasserie, with 45 established female founders who know what it takes to build a business.</p>
-<div class="rows" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:0;margin-top:64px;border-top:1px solid #55504a;border-bottom:1px solid #55504a">
+<div class="rows hero-rows" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:0;margin-top:64px;border-top:1px solid #55504a;border-bottom:1px solid #55504a">
 <div style="padding:28px 24px 28px 0"><p class="sff-eyebrow" style="margin-bottom:12px">Date</p><p class="sff-display sff-display--s">Monday 25 January 2027</p></div>
 <div style="padding:28px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow" style="margin-bottom:12px">Time</p><p class="sff-display sff-display--s">12 noon until 3pm</p><p class="caption" style="color:#b5aea6;text-transform:uppercase;letter-spacing:.14em;margin-top:8px">Standing drinks and canapés</p></div>
 <div style="padding:28px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow" style="margin-bottom:12px">Venue</p><p class="sff-display sff-display--s">The Ivy Manchester Brasserie</p></div>
 <div style="padding:28px 24px;border-left:1px solid #55504a"><p class="sff-eyebrow" style="margin-bottom:12px">Places</p><p class="sff-display sff-display--s">Limited to 45 founders</p></div>
 </div>
-<div style="display:flex;flex-wrap:wrap;gap:16px;margin-top:48px">
+<div class="hero-btns" style="display:flex;flex-wrap:wrap;gap:16px;margin-top:48px">
 <a class="sff-btn sff-btn--primary" href="#book" data-book>Book your place</a>
 <a class="sff-btn sff-btn--secondary" href="#afternoon">See the afternoon</a>
 </div>
-<img src="images/ivy-brasserie.jpg" alt="The bar and dining room at The Ivy Manchester Brasserie" style="display:block;width:100%;height:620px;object-fit:cover;margin-top:96px">
+<img src="images/ivy-brasserie.jpg" alt="The bar and dining room at The Ivy Manchester Brasserie" class="hero-img" style="display:block;width:100%;height:620px;object-fit:cover;margin-top:96px">
 </div>
 </section>
 
@@ -457,7 +479,7 @@ body.cb-open .cb{display:block}
 <p class="sff-eyebrow">Secure your place</p>
 <h2 class="sff-display sff-display--l">One afternoon. One room. <span class="ital">Then it's Manchester's turn.</span></h2>
 <p class="sff-display" style="font-size:72px;line-height:1;margin-top:48px">£95</p>
-<p class="caption" style="color:#b5aea6;text-transform:uppercase;letter-spacing:.14em;margin-top:12px">Per person · limited to 45 places · non-refundable<br>Our Winter Soirée sold out</p>
+<p class="caption" style="color:#b5aea6;text-transform:uppercase;letter-spacing:.14em;margin-top:12px">Per person · non-refundable<br>Limited to 45 places<br>Our Winter Soirée sold out</p>
 <p class="sff-display sff-display--s ital" style="margin-top:32px;color:#fcfaf7">“What a lovely day to be surrounded by such driven women.”</p>
 <p class="caption" style="color:#b5aea6;text-transform:uppercase;letter-spacing:.14em">Guest · The Winter Soirée</p>
 <p class="sff-eyebrow" style="margin-top:48px">What's included</p>
@@ -559,6 +581,9 @@ var c=get(); if(c==='yes'){loadPixel()} else if(c!=='no'){open()}
 <div aria-hidden="true" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap"><div class="builder-v2-widget tc-v2-widget-embeddable_button tc-v2-embeddable-trigger" data-widget-layout="embeddable_button" data-thrivecart-account="onlinetechhub" data-thrivecart-tpl="v2" data-thrivecart-product="76" data-thrivecart-modal="on" data-thrivecart-modal-opts="{&quot;style_modal_width&quot;:&quot;40&quot;,&quot;style_content_border_radius&quot;:&quot;0&quot;,&quot;attr_modal_background&quot;:&quot;on&quot;,&quot;style_modal_background_color&quot;:&quot;#202020&quot;,&quot;style_modal_background_opacity&quot;:&quot;70&quot;,&quot;attr_modal_blur&quot;:&quot;on&quot;,&quot;attr_content_shadow&quot;:&quot;off&quot;}"><div data-size="auto" data-style="rounded" data-align="center" data-block="embeddable_button" class="builder-v2-block builder-v2-block-embeddable_button"><button tabindex="-1" class="tc-v2-embeddable-trigger-el button" id="tc-open"><span>Book</span></button></div></div></div>
 <script async src="//tinder.thrivecart.com/embed/v2/thrivecart.js"></script>
 <script>document.addEventListener("click",function(e){var a=e.target.closest("[data-book]");if(!a)return;var t=document.getElementById("tc-open");if(t){e.preventDefault();t.click();}});</script>
+<script>
+(function(){var h=document.querySelector('.hero');function f(){document.body.classList.toggle('past-hero',h&&h.getBoundingClientRect().bottom<0)}addEventListener('scroll',f,{passive:true});f()})();
+</script>
 </body>
 </html>
 
